@@ -1,9 +1,18 @@
 {
-    "date": "2026-06-28",
-    "time": "00:36:41",
+    "date": "2026-12-02",
+    "time": "12:11:17",
     "test": "febrl_120K",
     "results": {
-        "train": 1.55,
-        "match": 5.82
-    }
+        "train": 1.91,
+        "match": 4.95
+    },
+    "pcSpecs": {
+        "OS": "Linux 7.0.0-1020-azure",
+        "CPU": "x86_64 \u00b7 4 cores",
+        "RAM": "16 GB",
+        "Storage": "144 GB",
+        "Spark": "/___/ .__/\\_,_/_/ /_/\\_\\   version 3.5.5",
+        "Java": "openjdk version 11.0.33.1 2026-11-17"
+    },
+    "dataSpecs": {}
 }
