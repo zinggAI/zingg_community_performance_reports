@@ -1,9 +1,18 @@
 {
-    "date": "2026-06-28",
-    "time": "04:32:39",
+    "date": "2026-12-02",
+    "time": "12:36:20",
     "test": "ncVoters_5M",
     "results": {
-        "train": 2.0,
-        "match": 52.43
-    }
+        "train": 2.17,
+        "match": 52.73
+    },
+    "pcSpecs": {
+        "OS": "Linux 7.0.0-1020-azure",
+        "CPU": "x86_64 \u00b7 4 cores",
+        "RAM": "16 GB",
+        "Storage": "144 GB",
+        "Spark": "/___/ .__/\\_,_/_/ /_/\\_\\   version 3.5.5",
+        "Java": "openjdk version 11.0.33.1 2026-11-17"
+    },
+    "dataSpecs": {}
 }
