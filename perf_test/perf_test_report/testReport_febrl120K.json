@@ -1,10 +1,10 @@
 {
-    "date": "2026-12-02",
-    "time": "12:11:17",
+    "date": "2026-12-04",
+    "time": "00:45:39",
     "test": "febrl_120K",
     "results": {
-        "train": 1.91,
-        "match": 4.95
+        "train": 1.26,
+        "match": 3.52
     },
     "pcSpecs": {
         "OS": "Linux 7.0.0-1020-azure",
