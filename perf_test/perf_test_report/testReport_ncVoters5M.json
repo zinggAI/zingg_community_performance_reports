@@ -1,10 +1,10 @@
 {
-    "date": "2026-12-13",
-    "time": "03:07:17",
+    "date": "2026-12-16",
+    "time": "03:05:29",
     "test": "ncVoters_5M",
     "results": {
-        "train": 1.55,
-        "match": 38.33
+        "train": 1.64,
+        "match": 40.71
     },
     "pcSpecs": {
         "OS": "Linux 7.0.0-1020-azure",
