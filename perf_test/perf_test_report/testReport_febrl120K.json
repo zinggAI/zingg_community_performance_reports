@@ -1,13 +1,13 @@
 {
-    "date": "2026-12-16",
-    "time": "00:30:21",
+    "date": "2026-12-19",
+    "time": "00:26:11",
     "test": "febrl_120K",
     "results": {
-        "train": 1.28,
-        "match": 3.63
+        "train": 1.55,
+        "match": 4.41
     },
     "pcSpecs": {
-        "OS": "Linux 7.0.0-1020-azure",
+        "OS": "Linux 7.0.0-1024-azure",
         "CPU": "x86_64 \u00b7 4 cores",
         "RAM": "16 GB",
         "Storage": "144 GB",
