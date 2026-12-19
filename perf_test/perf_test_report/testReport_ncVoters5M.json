@@ -1,13 +1,13 @@
 {
-    "date": "2026-12-16",
-    "time": "03:05:29",
+    "date": "2026-12-19",
+    "time": "03:05:28",
     "test": "ncVoters_5M",
     "results": {
-        "train": 1.64,
-        "match": 40.71
+        "train": 1.39,
+        "match": 29.96
     },
     "pcSpecs": {
-        "OS": "Linux 7.0.0-1020-azure",
+        "OS": "Linux 7.0.0-1024-azure",
         "CPU": "x86_64 \u00b7 4 cores",
         "RAM": "16 GB",
         "Storage": "144 GB",
